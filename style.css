@@ -1,0 +1,1525 @@
+/*Everything*/
+*{
+    
+    margin:0px;
+    padding:0px;
+    outline: 0px red solid;
+   
+    font-family: 'Roboto', sans-serif;
+    
+   
+}
+
+
+/*navbar*/
+ nav{
+    
+    height: 60px;
+    
+   z-index:100;
+   
+}
+.left{
+   
+    left: 60%;
+    
+   
+}
+nav li{
+    list-style:none;
+}
+
+#li2, #li3{
+    margin:15px 30px;
+    
+}
+nav a{
+    text-decoration: none;
+} 
+span{
+    font-size:30px;
+    margin:15px 30px ;
+}
+
+/*button*/
+.button{
+    
+    background-color:darkgray;
+    list-style-type:none;
+   
+    bottom:.005%;
+    margin:1%;
+    height:5%;
+    width:5%;
+    z-index:10;
+}
+
+.button a {
+   
+    text-decoration: none;
+
+}
+
+/*jumbotron*/
+
+.jumbotron{
+
+     height:120vh;
+     
+     z-index:0;
+     
+ 
+        
+}
+.jumbotextparagraph{
+    font-weight: 900px;
+}
+#jumbo1{
+    overflow:auto;
+     margin-bottom:5%;
+     background-size: cover;
+     background-repeat:no-repeat;
+     background-position:center;
+     background-image:url("https://codehs.com/uploads/4bc8e4a9e9f21837c61824535640fead");
+
+}
+.jumbotextone{
+     width:50%;
+     height:40%;
+     margin:auto;
+     margin-top:20%;
+     
+     
+}
+.jumbotext{
+     width:90%;
+     height:90%;
+     margin:auto;
+     /*margin-top:10%;*/
+    text-align:center;
+}
+
+.h1{
+    
+    margin-bottom:40px;
+    font-size:32px;
+    text-align:center;
+}
+
+#contain1{
+       
+      
+       
+        margin:0px;
+        height:80%;
+        
+        /*top:35%;*/
+}
+
+/*Image */
+.image{
+   background-image: url("https://codehs.com/uploads/279a0346d16f5ef7e5cfc15f323efccf");
+    text-align:center;
+    align-content:center;
+    padding:5%;
+    margin:2%;
+    border: brown 10px solid;
+    
+    /*outline:yellow 20px solid;*/
+}
+
+/*Carousel*/
+.sli{
+    margin-right:20px;
+    
+}
+
+.slidecontain{
+  width: 80%;
+  text-align: center;
+  overflow: hidden;
+  margin:auto;
+  margin-top: 20px;
+}
+
+.slides {
+  display: flex;
+ 
+  overflow-x: auto;
+  
+}
+
+.slides > div {
+  
+  flex-shrink: 0;
+  width: 100%;
+  height: 500px;
+ 
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 100px;
+}
+
+ img {
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.slidecontain > a {
+    font-size:2px;
+  display: inline-flex;
+  width: 10px;
+  height: 10px;
+  background: white;
+  text-decoration: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin: 0 0 0.5rem 0;
+  position: relative;
+}
+
+/*Form*/
+.containerform{
+    display:flex;
+   
+}
+.top{
+    width:100%;
+    height:10%;
+    font-size:40px;
+  
+    text-align:center;
+    /*padding:2%;*/
+    position:relative;
+    font-size:30px;
+    top:0%;
+    /*outline:green 2px solid;*/
+    margin-bottom:30px;
+    margin-top:30px;
+}
+.form{
+    width:50vh;
+    background-color:rgb(98, 111, 110);
+    height:50vh;
+    padding:10px;
+    margin-right:0px;
+     margin-left:20px;
+     /*margin:auto;*/
+    color: black;
+    font-size:30px;
+   /*outline:pink 2px solid;*/
+   
+}
+.form2{
+  height:35%;
+  position:relative;
+    
+}
+#user, #pass{
+      background-color:rgb(98, 111, 110);
+      color:white;
+       width:40vh;
+      height:35%;
+}
+
+#text1, #text2{
+    color:black;
+    height:20%;
+   
+}
+
+#login{
+    color:white;
+    
+    
+}
+.formw{
+    width: 150vh;
+    margin-left:20px;
+    position:relative;
+    /*border:pink 2px solid;*/
+}
+
+
+
+/*Hippo*/
+
+.hippo{
+    color:white;
+    background-color:rgb(98, 111, 0);
+    background: linear-gradient(90deg, rgba(54,69,68,1) 0%, rgba(54,69,68,0.68531162464986) 0%);
+}
+
+/*Grid*/
+.item1{
+   display:flex;
+   
+}
+.grid{
+    display:grid;
+    grid-template-columns: repeat(2, auto);
+    grid-gap:20px;
+    grid-template-rows:40vh 40vh;
+    grid-row:auto auto;
+    margin:80px;
+    text-align:left;
+   
+}
+
+/*Card*/
+/*.cp{*/
+/*    margin-top:15%;*/
+/*}*/
+
+.item1{
+    /*max-width:50%;*/
+}
+
+.cardp2{
+    
+ 
+     overflow:scroll;
+    
+   color:black;
+    background-color:gray;
+    padding:1%;
+    width:60%;
+    height:100%;
+}
+
+.cardp1{
+    /*margin-bottom:10%;*/
+    /*position:relative;*/
+    /*top:20%;*/
+   padding:1%;
+    background-color:darkgray;
+     width:40%;
+    height:100%;
+   
+    
+     
+}
+.border{
+    border:10px rgb(44, 52, 56) double;
+}
+
+#card3{
+    display:flex;
+}
+
+/*formating*/
+
+.red{
+    color:white;
+}
+
+
+
+/*responsive design*/
+
+@media only screen and (max-width: 600px) {
+    .slip{
+        font-size:12%;
+    }
+    .containerform{
+        display:inline;
+    }
+    .displayinlinephone{
+         display:inline;
+     
+    }
+    .textaligncenterphone{
+        text-align:center;
+    }
+     .alignitemscenterphone{
+         align-items:center;
+     }
+     .aligncontentcenterphone{
+       align-content:center;  
+     }
+    .jumbotron{
+      color:white;
+     width:100%;
+     height:100vh;
+     z-index:0;
+     
+    
+   
+        
+}
+    #jumbotext2 {
+        font-size: 125%;
+        
+    }
+.cardp2{
+   color:black;
+    width:100%;
+    height:80%;
+    padding:0% 2% 0% 2%;
+}
+
+.cardp1{
+ padding:0% 2% 0% 2%;
+    /*margin-bottom:10%;*/
+    background-color:darkgrey;
+     height:20%;
+     width:100%;
+     text-align:center;
+     align-items:center;
+     align-content:center;
+}
+
+.item1{
+display:inline;
+
+}
+#card3{
+    display:inline;
+}
+  .jumbotextone{
+     width:80%;
+     height:40%;
+     margin-top:30%;
+    }
+  
+    .jumbotext{
+     
+     width:auto;
+     height:auto;
+     margin-top:60%;
+    }
+    .button{
+        width:8%;
+    }
+    .left{
+        left:20%;   
+    }
+    
+    .image{
+        width:70%;
+    }
+    
+    .top{
+        /*padding:4.5%;*/
+        /*margin-top:10px;*/
+        /* margin-bottom:10px;*/
+        font-size:20px; 
+        position:relative;
+        top:0%;
+    /*outline:green 20px solid;*/
+    }
+    
+ 
+    .jumbo2{
+   
+     height:80vh;
+    }
+    .form{
+
+      padding:20% 5% 20% 4%;
+    
+     margin-left:3%;
+       position:relative;
+        top:0%;
+        width:80%;
+         height:30vh;
+    }
+    .form2{
+         
+          
+      margin-right:0px;
+      
+       position:relative;
+        top:0%;
+        width:90%;
+    }
+.formw{
+margin-right:0px;
+margin-left:0%;
+position:relative;
+top:0%;
+width:90%;
+height:40%;
+}
+.image{
+height:20%;
+border:0px black solid;
+position:relative;
+left:0%;
+color:white;
+width:100%;
+text-align:center;
+align-content:center;
+padding:0%;
+
+}
+
+.grid{
+    grid-template-columns: repeat(1, auto);
+    grid-template-rows: 40vh 40vh 40vh 40vh;
+}
+ 
+
+  .slides > div {
+ 
+  flex-shrink: 0;
+  width: 100%;
+  height: 380px;
+  background: #eee;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 100px;
+}
+}
+
+@media only screen and (max-width: 700px){
+      .cardp2{
+    /*outline:yellow 20px solid;*/
+   color:black;
+    background-color:gray;
+    /*margin-bottom:10%;*/
+    width:100%;
+    height:80%;
+}
+
+.cardp1{
+    /*margin-bottom:10%;*/
+    background-color:darkgrey;
+     height:20%;
+     width:100%;
+     text-align:center;
+     align-items:center;
+     align-content:center;
+}
+
+/*.item1{*/
+/*    display:inline;*/
+/*}*/
+/*#card3{*/
+/*    display:inline;*/
+/*}*/
+    .left{
+        left:30%;
+    }
+    .slides > div {
+ 
+  flex-shrink: 0;
+  width: 100%;
+  height: 380px;
+  background: #eee;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 100px;
+}
+    .form{
+      margin-right:4.5%;
+     margin-left:4.5%;
+    }
+    .jumbotext{
+    /*position:relative;*/
+    /*text-align:center;*/
+    /* justify-content:center;*/
+    /* align-items:center;*/
+     width:80%;
+     height:40%;
+     /*overflow:auto;*/
+    }
+}
+
+
+
+/*formatting*/
+.textaligncenter {
+  text-align: center;
+}
+
+.textalignleft {
+  text-align: left;
+}
+
+.textalignright{
+  text-align: right;
+}
+
+.textalignjustify{
+  text-align: justify;
+}
+
+.alignitemscenter{
+  align-items: center;
+}
+.alignitemsstart{
+    align-items: start;
+}
+.alignitemsend{
+    align-items: end;
+}
+.aligncontentcenter{
+    align-content:center;
+}
+.aligncontentleft{
+    align-content:left;
+}
+/*.alignitems{*/
+/*    center	Lines are packed toward the center of the flex container	*/
+/*flex-start	Lines are packed toward the start of the flex container	*/
+/*flex-end	Lines are packed toward the end of the flex container*/
+/*initial	Sets this property to its default value.*/
+/*inherit	Inherits this property from its parent element.*/
+/*start	Items are positioned at the beginning of their individual grid cells, in the block direction	*/
+/*end	Items are positioned at the end of the their individual grid cells, in the block direction*/
+/*}*/
+.justifycontentcenter{
+ justify-content:center;   
+}
+.justifycontentend{
+justify-content: end; 
+}
+.justifycontentstart{
+justify-content: start;
+}
+.positionrelative{
+    position:relative;
+}
+.positionfixed{
+    position:fixed;
+}
+.positionabsolute{
+    position:absolute;
+}
+.displayflex{
+
+  display:flex;  
+}
+.displaygrid{
+    display:grid; 
+}
+.displayinline{
+    display:inline;
+}
+.displayblock{
+    display:block;
+}
+/*text*/
+.fontsize12percent{
+    font-size:12%;
+}
+.fontsize20percent{
+    font-size:20%;
+}
+.fontsize30percent{
+    font-size:30%;
+}
+/*width*/
+.width100percent{
+    width:100%;
+}
+/*height*/
+.height100vh{
+    height:100vh;
+}
+/*colors*/
+.brandrnavcolor{
+     background: linear-gradient(90deg, rgba(54,69,68,1) 0%, rgba(54,69,68,0.68531162464986) 0%);
+}
+.brandrnavcolor2{
+    background-color:rgb(98, 111, )
+}
+.brandrblack{
+    background-color:rgb(33,33,33);
+}
+.backgroundcolorwhite{
+    background-color:white;
+}
+.backgroundcolorlightgray{
+     background-color:gray;
+}
+.backgroundcolorgray{
+     background-color:darkgray;
+}
+.backgroundcolordarkgrey{
+    background-color:rgb(44, 52, 56);
+}
+.textcolorred{
+    color:red;
+}
+.textcolorblue{
+    color:blue;
+}
+.textcoloryellow{
+    color:yellow;
+}
+.textcolororange{
+    
+}
+.textcolorgreen{
+    color:green;
+}
+.textcolorpurple{
+    color:purple;
+}
+.textcolorpink{
+color:pink;    
+}
+.textcolorbrown{
+    
+}
+.textcolorblack{
+    color:black;
+}
+.textcolorwhite{
+    color:white;
+}
+
+.backgroundcolorred{
+background-color:rgb(255,0,0);
+}
+.backgroundcolorlime{
+background-color:rgb(0,255,0);
+}
+.backgroundcolorazure{
+background-color:(240,255,255);
+}
+.backgroundcolorblue{
+
+background-color:rgb(0,0,255);
+}
+
+.backgroundcoloryellow{
+background-color:rgb(255,255,0);
+}
+
+.backgrouncoloraqua{
+ background-color:rgb(0,255,255);   
+}
+
+.backgroundcolormagenta{
+background-color:rgb(255,0,255);
+}
+.backgroundcolorsilver{
+
+background-color:rgb(192,192,192);
+}
+.backgroundcolorgray{
+background-color:rgb(128,128,128);
+}
+.backgroundcolormaroon{
+background-color:rgb(128,0,0);
+}
+.backgroundcolorolive{
+
+
+background-color:rgb(128,128,0);
+}
+.backgroundcolorgreen{
+
+
+background-color:rgb(0,128,0);
+}
+.backgroundcolorpurple{
+background-color:rgb(128,0,128);
+}
+.backgroundcolorteal{
+background-color:rgb(0,128,128);
+}
+
+
+.backgroundcolornavy{
+background-color:rgb(0,0,128);
+}
+scarlet
+.backgroundcolorscarlet{
+
+background-color:rgb(128,0,0);
+}
+dark red
+
+.backgroundcolordarkred{
+background-color:rgb(139,0,0);
+}
+.backgroundcolorbrown{
+
+
+
+background-color:rgb(165,42,42);
+}
+firebrick
+
+.backgroundcolorfirebrick{
+background-color:rgb(178,34,34);
+}
+crimson
+
+.backgroundcolorcrimson{
+background-color:rgb(220,20,60);
+}
+red
+
+.backgroundcolorred{
+background-color:rgb(255,0,0);
+}
+tomato
+
+.backgroundcolortomato{
+background-color:rgb(255,99,71);
+}
+coral
+
+.backgroundcolorcoral{
+background-color:rgb(255,127,80);
+}
+Pale rose
+
+.backgroundcolorpalerose{
+background-color:rgb(205,92,92);
+}
+light coral
+
+.backgroundcolorlightcoral{
+background-color:rgb(240,128,128);
+} 
+dark salmon
+
+.backgroundcolordarksalmon{
+background-color:rgb(233,150,122);
+}
+salmon
+
+.backgroundcolorsalmon{
+background-color:rgb(250,128,114);
+}
+light salmon
+
+.backgroundcolorlightsalmon{
+background-color:rgb(255,160,122);
+}
+orange red
+
+.backgroundcolororangered{
+background-color:rgb(255,69,0);
+}
+dark orange
+
+.backgroundcolordarkorange{
+background-color:rgb(255,140,0);
+}
+orange
+
+.backgroundcolorange{
+background-color:rgb(255,165,0);
+}
+gold
+dark violet
+
+.backgroundcolordarkviolet{
+background-color:rgb(148,0,211);
+ }
+dark orchid
+
+.backgroundcolordarkorchid{
+background-color:rgb(153,50,204);
+ }
+medium orchid
+
+.backgroundcolormediumorchid{
+background-color:rgb(186,85,211);
+ }
+purple
+
+.backgroundcolorpurple{
+background-color:rgb(128,0,128);
+ }
+thistle
+
+.backgroundcolorthistle{
+background-color:rgb(216,191,216);
+ }
+plum
+
+.backgroundcolorplum{
+background-color:rgb(221,160,221);
+ }
+violet
+
+.backgroundcolorviolet{
+background-color:rgb(238,130,238);
+ }
+magenta
+
+.backgroundcolormagenta{
+background-color:rgb(255,0,255);
+ }
+orchid
+.backgroundcolororchid{
+
+background-color:rgb(218,112,214);
+ }
+medium violet red
+
+.backgroundcolormediumvioletred{
+background-color:rgb(199,21,133);
+ }
+pale violet red
+
+.backgroundcolorpalevioletred{
+background-color:rgb(219,112,147);
+ }
+deep pink
+.backgroundcolordeeppink{
+
+background-color:rgb(255,20,147);
+ }
+hot pink
+.backgroundcolorhotpink{
+
+background-color:rgb(255,105,180);
+ }
+
+.backgroundcolorgold{
+background-color:rgb(255,215,0);
+}
+dark goldenrod
+
+.backgroundcolordarkgold{
+background-color:rgb(184,134,11);
+}
+goldenrod
+
+.backgroundcolorgoldenrod{
+background-color:rgb(218,165,32);
+}
+pale golden rod
+
+.backgroundcolorpalegoldenrod{
+background-color:rgb(238,232,170);
+} 
+dark khaki
+
+.backgroundcolordarkkhaki{
+background-color:rgb(189,183,107);
+ }
+khaki
+
+.backgroundcolorkhaki{
+background-color:rgb(240,230,140);
+ }
+/*.backgroundcolorolive{*/
+/*background-color:rgb(128,128,0);*/
+/* }*/
+yellow
+
+.backgroundcoloryellow{
+background-color:rgb(255,255,0);
+ }
+yellow green
+
+.backgroundcoloryellowgreen{
+background-color:rgb(154,205,50);
+ }
+dark olive green
+
+.backgroundcolordarkolivegreen{
+background-color:rgb(85,107,47);
+ }
+olive drab
+
+.backgroundcolorolivedrab{
+background-color:rgb(107,142,35);
+ }
+lawn green
+
+.backgroundcolorlangreen{
+background-color:rgb(124,252,0);
+ }
+
+chartreuse
+
+.backgroundcolorchartreuse{
+background-color:rgb(127,255,0);
+ }
+green yellow
+
+.backgrouncolorgreenyellow{
+background-color:rgb(173,255,47);
+ }
+.backgroundcolordarkgreen{
+
+
+background-color:rgb(0,100,0);
+ }
+green
+
+.backgroundcolorgreen{
+background-color:rgb(0,128,0);
+ }
+forest green
+
+.backgroundcolorforestgreen{
+background-color:rgb(34,139,34);
+ }
+lime
+
+.backgroundcolorlime{
+background-color:rgb(0,255,0);
+ }
+lime green
+
+.backgroundcolorlimegreen{
+background-color:rgb(50,205,50);
+ }
+light green
+
+.backgroundcolorlightgreen{
+background-color:rgb(144,238,144);
+ }
+pale green
+
+.backgroundcolorpalegreen
+rgb(152,251,152);
+ 
+dark sea green
+
+.backgroundcolordarkseagreen{
+background-color:rgb(143,188,143);
+ }
+medium spring green
+
+.backgroundcolormediumspringgreen{
+background-color:rgb(0,250,154);
+ }
+spring green
+
+.backgroundcolorspringgreen{
+background-color:rgb(0,255,127);
+ }
+sea green
+.backgroundcolorseagreen{
+
+
+background-color:rgb(46,139,87);
+ }
+medium aquamarine
+
+.backgroundcolormediumaquamarine{
+background-color:rgb(102,205,170);
+ }
+medium sea green
+
+.backgroundcolormediumseagreen{
+background-color:rgb(60,179,113);
+ }
+light sea green
+
+.backgroundcolorlightseagreen{
+background-color:rgb(32,178,170);
+ }
+dark slate gray
+
+.backgroundcolordarkslategray{
+background-color:rgb(47,79,79);
+ }
+.backgroundcolorteal{
+background-color:rgb(0,128,128);
+ }
+dark cyan
+
+.backgroundcolordarkcyan{
+background-color:rgb(0,139,139);
+ }
+aqua
+
+.backgroundcoloraqua{
+background-color:rgb(0,255,255);
+ }
+cyan
+
+.backgroundcolorcyan{
+background-color:rgb(0,255,255);
+ }
+light cyan
+
+.backgroundcolorlightcyan{
+background-color:rgb(224,255,255);
+ }
+dark turquoise
+
+.backgroundcolordarkturquoise{
+background-color:rgb(0,206,209);
+ }
+turquoise
+
+.backgroundcolorturquoise{
+background-color:rgb(64,224,208);
+ }
+medium turquoise
+
+.backgroundcolormediumturquoise{
+background-color:rgb(72,209,204);
+ }
+
+.backgroundcolorpaleturquoise{
+
+background-color:rgb(175,238,238);
+ }
+
+
+.backgroundcoloraquamarine{
+background-color:rgb(127,255,212);
+ }
+
+
+.backgroundcolorpowderblue{
+background-color:rgb(176,224,230);
+ }
+
+
+.backgroundcolorcadetblue{
+background-color:rgb(95,158,160);
+ }
+steel blue
+
+.backgroundcolorsteelblue{
+background-color:rgb(70,130,180);
+ }
+cornflower blue
+
+.backgroundcolorcornflowerblue{
+background-color:rgb(100,149,237);
+ }
+deep sky blue
+
+.backgroundcolordeepskyblue{
+background-color:rgb(0,191,255);
+ }
+dodger blue
+
+.backgroundcolordodgerblue{
+background-color:rgb(30,144,255);
+ }
+light blue
+
+.backgroundcolorlightblue{
+background-color:rgb(173,216,230);
+} 
+sky blue
+.backgroundcolorskyblue{
+
+background-color:rgb(135,206,235);
+ }
+light sky blue
+
+.backgroundcolorlightskyblue{
+background-color:rgb(135,206,250);
+ }
+midnight blue
+
+.backgroundcolormidnightblue{
+background-color:rgb(25,25,112);
+ }
+Light navy
+
+.backgroundcolorlightnavy{
+background-color:rgb(0,0,128);
+ }
+dark blue
+
+.backgroundcolordarkblue{
+background-color:rgb(0,0,139);
+ }
+medium blue
+
+.backgroundcolormediumblue{
+background-color:rgb(0,0,205);
+ }
+blue
+
+.backgroundcolorblue{
+background-color:rgb(0,0,255);
+ }
+royal blue
+
+.backgroundcolorroyalblue{
+background-color:rgb(65,105,225);
+ }
+blue violet
+
+.backgroundcolorblueviolet{
+background-color:rgb(138,43,226);
+ }
+indigo
+
+.backgroundcolorindigo{
+background-color:rgb(75,0,130);
+ }
+dark slate blue
+
+.backgroundcolordarkslateblue{
+background-color:rgb(72,61,139);
+ }
+slate blue
+
+.backgroundcolorslateblue{
+background-color:rgb(106,90,205);
+ }
+medium slate blue
+
+.backgroundcolormediumslateblue{
+background-color:rgb(123,104,238);
+ }
+medium purple
+
+.backgroundcolormediumpurple{
+background-color:rgb(147,112,219);
+ }
+dark magenta
+
+.backgroundcolordarkmagenta{
+background-color:rgb(139,0,139);
+ }
+
+
+/*margin,padding,borders*/
+.borderstyledotted {border-style: dotted;}
+.borderstyledashed {border-style: dashed;}
+.borderstylesolid {border-style: solid;}
+.borderstyledouble {border-style: double;}
+.borderstylegroove {border-style: groove;}
+.borderstyleridge {border-style: ridge;}
+.borderstyleinset {border-style: inset;}
+.borderstyleoutset {border-style: outset;}
+.borderstylenone {border-style: none;}
+.borderstylehidden {border-style: hidden;}
+.margininherit{
+    margin: inherit;
+}
+.margininital{
+margin: initial;
+}
+.marginleftauto{
+    margin-left:auto;
+}
+.marginrightauto{
+  margin-right: auto;
+}
+.marginbottomauto{
+    margin-bottom:auto;
+}
+.margintopauto{
+  margin-top: auto;
+}
+.marginauto{
+    margin:auto;
+}
+.margin1rem{
+    margin:1rem;
+}
+.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin1rem{
+    margin:1rem;
+}.margin57rem{
+    margin:57rem;
+}.margin58rem{
+    margin:58rem;
+}.margin59rem{
+    margin:59rem;
+}.margin60rem{
+    margin:60rem;
+}.margin61rem{
+    margin:61rem;
+}.margin62rem{
+    margin:62rem;
+}.margin63rem{
+    margin:63rem;
+}.margin64rem{
+    margin:64rem;
+}.margin65rem{
+    margin:65rem;
+}.margin66rem{
+    margin:66rem;
+}.margin67rem{
+    margin:67rem;
+}.margin68rem{
+    margin:68rem;
+}.margin69rem{
+    margin:69rem;
+}.margin70rem{
+    margin:70rem;
+}.margin71rem{
+    margin:71rem;
+}.margin72rem{
+    margin:72rem;
+}.margin73rem{
+    margin:73rem;
+}.margin74rem{
+    margin:74rem;
+}.margin75rem{
+    margin:75rem;
+}.margin76rem{
+    margin:76rem;
+}.margin78rem{
+    margin:78rem;
+}.margin79rem{
+    margin:79rem;
+}.margin80rem{
+    margin:80rem;
+}.margin81rem{
+    margin:81rem;
+}.margin82rem{
+    margin:82rem;
+}.margin83rem{
+    margin:83rem;
+}.margin84rem{
+    margin:84rem;
+}.margin85rem{
+    margin:85rem;
+}.margin86rem{
+    margin:86rem;
+}.margin87rem{
+    margin:87rem;
+}.margin88rem{
+    margin:88rem;
+}.margin89rem{
+    margin:89rem;
+}.margin90rem{
+    margin:90rem;
+}.margin91rem{
+    margin:91rem;
+}.margin92rem{
+    margin:92rem;
+}.margin93rem{
+    margin:93rem;
+}.margin94rem{
+    margin:94rem;
+}.margin95rem{
+    margin:95rem;
+}.margin96rem{
+    margin:96rem;
+}.margin97rem{
+    margin:97rem;
+}.margin98rem{
+    margin:98rem;
+}.margin99rem{
+    margin:99rem;
+}.margin100rem{
+    margin:100rem;
+}
